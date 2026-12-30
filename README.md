@@ -273,3 +273,11 @@ npm run rules:test            # Firestore security rules against local emulators
 ## Contributing
 
 PRs welcome. The codebase is intentionally dependency-light — no bundlers, no frameworks. Keep it that way. When adding a new screen, follow the existing module pattern: a file in `modules/` that exports `render(context)` returning an HTML string, and optionally `bind(root, context)` for event wiring.
+
+## Live Demo
+
+**Live app:** https://power-house-gym-alpha.vercel.app/
+
+**Demo video:** [docs/gym-app-fixed-demo-v2.mp4](docs/gym-app-fixed-demo-v2.mp4)
+
+**Full source archive:** [power-house-gym.zip](power-house-gym.zip)
