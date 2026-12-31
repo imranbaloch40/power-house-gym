@@ -1,5 +1,7 @@
 # POWER HOUSE GYM
 
+> ## [Buy the full source code on Gumroad - $29 launch price (was $49)](https://imranblc.gumroad.com/l/power-house-gym-management-app)
+
 STRONGER TODAY, HEALTHIER TOMORROW.
 
 POWER HOUSE GYM is a gym-management progressive web app (vanilla JS, ES modules) backed by Firebase Auth + Firestore and hostable free on GitHub Pages. It includes member, trainer, payment, attendance, workout, and reporting workflows, with Pakistani Rupee display formatting.
@@ -281,3 +283,10 @@ PRs welcome. The codebase is intentionally dependency-light — no bundlers, no 
 **Demo video:** [docs/gym-app-fixed-demo-v2.mp4](docs/gym-app-fixed-demo-v2.mp4)
 
 **Full source archive:** [power-house-gym.zip](power-house-gym.zip)
+
+> ## 🚀 Get the full source code — $29 launch price (was $49)
+>
+> **[👉 Buy POWER HOUSE GYM on Gumroad](https://imranblc.gumroad.com/l/power-house-gym-management-app)** — complete gym management app source code (PWA + Firebase): members, payments & receipts, attendance, WhatsApp renewal reminders, trainers, workouts and Excel reports.
+
+
+
